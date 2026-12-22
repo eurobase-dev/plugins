@@ -39,8 +39,9 @@ direct connection, not both, so the agent does not see duplicate tools.
   keep secret values out of it.
 
 Writes need the Write or Full level you grant on the consent page.
-The agent cannot delete anything. Never paste tokens, cookies or secrets into a prompt
-or into `.mcp.json`.
+With write access, the agent can delete sandboxes and disposable databases. It cannot
+delete projects or Functions. Never paste tokens, cookies or secrets into a prompt or
+into `.mcp.json`.
 
 ## Revoke
 
