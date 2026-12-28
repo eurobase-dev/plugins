@@ -1,8 +1,16 @@
 {
   "name": "eurobase",
-  "version": "0.3.0",
-  "description": "Eurobase remote MCP: deploy GitHub repositories and inspect deployments, logs and usage.",
-  "author": { "name": "Eurobase" },
-  "homepage": "https://eurobase.dev",
-  "repository": "https://github.com/eurobase-dev/plugins"
+  "displayName": "Eurobase",
+  "version": "0.4.0",
+  "description": "Put your app online from Claude. Create a project on Eurobase, a European cloud, deploy a GitHub repository you've connected, follow the deployment and read the logs when something fails. You choose which projects Claude can use.",
+  "author": { "name": "Eurobase", "email": "support@eurobase.dev", "url": "https://eurobase.dev" },
+  "homepage": "https://eurobase.dev/docs/agents",
+  "repository": "https://github.com/eurobase-dev/plugins",
+  "license": "MIT",
+  "keywords": ["eurobase", "deploy", "hosting", "cloud", "europe", "logs"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://eurobase.dev/docs/agents",
+  "supportUrl": "https://eurobase.dev/docs/support",
+  "privacyPolicyUrl": "https://eurobase.dev/legal/privacy",
+  "termsOfServiceUrl": "https://eurobase.dev/legal/terms"
 }
