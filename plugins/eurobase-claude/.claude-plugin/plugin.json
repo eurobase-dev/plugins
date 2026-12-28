@@ -1,7 +1,7 @@
 {
   "name": "eurobase",
   "displayName": "Eurobase",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Put your app online from Claude. Create a project on Eurobase, a European cloud, deploy a GitHub repository you've connected, follow the deployment and read the logs when something fails. You choose which projects Claude can use.",
   "author": {
     "name": "Eurobase",
